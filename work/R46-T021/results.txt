@@ -1,0 +1,20 @@
+== full template ==
+PASS  workspace.xml                      -> line 1: workspace.xml
+PASS  a/b/workspace.xml                  -> line 1: workspace.xml
+PASS  workspace.xml.bak                  -> not ignored
+PASS  my-workspace.xml                   -> not ignored
+PASS  junitvmwatcher.properties          -> line 18: junit*.properties
+PASS  junitvmwatcher42.properties        -> line 18: junit*.properties
+PASS  sub/junitvmwatcher7.properties     -> line 18: junit*.properties
+PASS  junitvmwatcher42.txt               -> not ignored
+PASS  myjunitvmwatcher.properties        -> not ignored
+PASS  build.properties                   -> line 3: build.properties
+PASS  app/build.properties               -> line 3: build.properties
+PASS  build.properties.bak               -> not ignored
+PASS  mybuild.properties                 -> not ignored
+== line 2 alone ==
+PASS  junitvmwatcher42.properties        -> line 1: junitvmwatcher*.properties
+PASS  junit_other.properties             -> not ignored
+git version 2.54.0 (Apple Git-157)
+python 3.9.6
+RESULT: ALL PASSED
