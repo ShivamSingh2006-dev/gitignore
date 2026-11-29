@@ -72,8 +72,7 @@ def run_suite(title, gitignore_text, cases, log):
             ok = ignored == want_ignored and (not want_ignored or rule == want_rule)
             where = "line %s: %s" % (line_no, rule) if ignored else "not ignored"
             msg = "%s  %-34s -> %s" % ("PASS" if ok else "FAIL", rel, where)
-            if not ok:
-                msg += "   (expected ignored=%s rule=%s)" % (want_ignored, want_rule)
+            msg += "   [expected ignored=%s rule=%s]" % (want_ignored, want_rule)
             print(msg)
             log.append(msg)
             fails += 0 if ok else 1
